@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime — AniPulse</title>
+    <link rel="stylesheet" href="website.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manufacturing+Consent&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="title">
+        <a href="homepage.html">AniPulse</a>
+    </div>
+    <hr>
+    <div class="edition-bar">
+        <span id="edition-date"></span>
+        <button type="button" id="theme-toggle">Night Edition</button>
+    </div>
+    <hr>
+    <div class="nav-bar">
+        <ul class="nav-bar">
+            <li><a href="news.html">News</a></li>
+            <li><a href="features.html">Features</a></li>
+            <li><a href="anime.html">Anime</a></li>
+            <li><a href="schedule.html">Schedule</a></li>
+        </ul>
+    </div>
+    <hr>
+    <div class="filter-bar">
+        <input type="search" id="content-search" placeholder="Search anime titles...">
+        <select id="category-filter">
+            <option value="all">All Categories</option>
+            <option value="seasonal">Fall 2026 Seasonal Lineup</option>
+            <option value="recommendations">Genre Recommendations</option>
+        </select>
+        <span id="filter-status">Showing 16 items.</span>
+    </div>
+    <hr>
+    <div class="content-anime">
+        <div class="content-anime-sections">
+            <h3 class="content-anime-title">Fall 2026 Seasonal Lineup</h3>
+            <div class="side">
+                <div class="cards filterable-card" data-category="seasonal">
+                    <div class="cards-body">
+                        <img src="images/apothecary diaries.jpeg" alt="The Apothecary Diaries Season 3">
+                        <h3>The Apothecary Diaries Season 3</h3>
+                        <p>Available on: Crunchyroll, Netflix</p>
+                    </div>
+                </div>
+                <div class="cards filterable-card" data-category="seasonal">
+                    <div class="cards-body">
+                        <img src="images/Black_Clover_S2.png" alt="Black Clover Season 2">
+                        <h3>Black Clover Season 2</h3>
+                        <p>Available on: Crunchyroll, Netflix, iQIYI</p>
+                    </div>
+                </div>
+                <div class="cards filterable-card" data-category="seasonal">
+                    <div class="cards-body">
+                        <img src="images/reincarnatedswordseason2.png" alt="Reincarnated as a Sword Season 2">
+                        <h3>Reincarnated as a Sword Season 2</h3>
+                        <p>Available on: HIDIVE</p>
+                    </div>
+                </div>
+                <div class="cards filterable-card" data-category="seasonal">
+                    <div class="cards-body">
+                        <img src="images/blue box.png" alt="Blue Box Season 2">
+                        <h3>Blue Box Season 2</h3>
+                        <p>Available on: Netflix</p>
+                    </div>
+                </div>
+            </div>
+            <div class="side">
+                <div class="cards filterable-card" data-category="seasonal">
+                    <div class="cards-body">
+                        <img src="images/Firefly-Wedding.png" alt="Firefly Wedding">
+                        <h3>Firefly Wedding</h3>
+                        <p>Available on: Crunchyroll, Netflix</p>
+                    </div>
+                </div>
+                <div class="cards filterable-card" data-category="seasonal">
+                    <div class="cards-body">
+                        <img src="images/Tokyo-Revengers-War-of-the-Three-Titans-Arc.png" alt="Tokyo Revengers: War of the Three Titans Arc">
+                        <h3>Tokyo Revengers: War of the Three Titans Arc</h3>
+                        <p>Available on: Disney+, iQIYI</p>
+                    </div>
+                </div>
+                <div class="cards filterable-card" data-category="seasonal">
+                    <div class="cards-body">
+                        <img src="images/seitokai.jpg" alt="Even the Student Council Has Its Holes!">
+                        <h3>Even the Student Council Has Its Holes!</h3>
+                        <p>Available on: Aniplex</p>
+                    </div>
+                </div>
+                <div class="cards filterable-card" data-category="seasonal">
+                    <div class="cards-body">
+                        <img src="images/The_Ramparts_of_Ice.png" alt="The Ramparts of Ice Season 2">
+                        <h3>The Ramparts of Ice Season 2</h3>
+                        <p>Available on: Netflix</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="content-anime-sections">
+            <h3 class="content-anime-title">Genre Recommendations</h3>
+            <div class="side">
+                <div class="cards filterable-card" data-category="recommendations">
+                    <div class="cards-body">
+                        <img src="images/frieren.jpeg" alt="Frieren">
+                        <h3>Frieren</h3>
+                        <p>Adventure, Fantasy</p>
+                        <p>Available on: Netflix, iQIYI, Tonton</p>
+                    </div>
+                </div>
+                <div class="cards filterable-card" data-category="recommendations">
+                    <div class="cards-body">
+                        <img src="images/Attack-on-Titan.png" alt="Attack on Titan">
+                        <h3>Attack on Titan</h3>
+                        <p>Action, Suspense</p>
+                        <p>Available on: Crunchyroll, Netflix, iQIYI</p>
+                    </div>
+                </div>
+                <div class="cards filterable-card" data-category="recommendations">
+                    <div class="cards-body">
+                        <img src="images/asilentvoice.png" alt="A Silent Voice">
+                        <h3>A Silent Voice</h3>
+                        <p>Romance, Drama</p>
+                        <p>Available on: Crunchyroll, Netflix</p>
+                    </div>
+                </div>
+                <div class="cards filterable-card" data-category="recommendations">
+                    <div class="cards-body">
+                        <img src="images/death note.png" alt="Death Note">
+                        <h3>Death Note</h3>
+                        <p>Psychological, Suspense</p>
+                        <p>Available on: Netflix, Amazon Prime Video</p>
+                    </div>
+                </div>
+            </div>
+            <div class="side">
+                <div class="cards filterable-card" data-category="recommendations">
+                    <div class="cards-body">
+                        <img src="images/fullmetal.png" alt="Fullmetal Alchemist Brotherhood">
+                        <h3>Fullmetal Alchemist Brotherhood</h3>
+                        <p>Military, Action</p>
+                        <p>Available on: Netflix</p>
+                    </div>
+                </div>
+                <div class="cards filterable-card" data-category="recommendations">
+                    <div class="cards-body">
+                        <img src="images/demon slayer.png" alt="Demon Slayer: Kimetsu no Yaiba">
+                        <h3>Demon Slayer: Kimetsu no Yaiba</h3>
+                        <p>Supernatural, Action</p>
+                        <p>Available on: Crunchyroll, Netflix, iQIYI, BiliBili, Disney+</p>
+                    </div>
+                </div>
+                <div class="cards filterable-card" data-category="recommendations">
+                    <div class="cards-body">
+                        <img src="images/your name.png" alt="Your Name">
+                        <h3>Your Name</h3>
+                        <p>Drama, Romance</p>
+                        <p>Available on: Google Play Movies</p>
+                    </div>
+                </div>
+                <div class="cards filterable-card" data-category="recommendations">
+                    <div class="cards-body">
+                        <img src="images/my hero academia.png" alt="My Hero Academia">
+                        <h3>My Hero Academia</h3>
+                        <p>Super Power, School</p>
+                        <p>Available on: Crunchyroll, Netflix, iQIYI</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>

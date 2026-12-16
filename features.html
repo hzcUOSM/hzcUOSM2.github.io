@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Features — AniPulse</title>
+    <link rel="stylesheet" href="website.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manufacturing+Consent&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="title">
+        <a href="homepage.html">AniPulse</a>
+    </div>
+    <hr>
+    <div class="edition-bar">
+        <span id="edition-date"></span>
+        <button type="button" id="theme-toggle">Night Edition</button>
+    </div>
+    <hr>
+    <div class="nav-bar">
+        <ul class="nav-bar">
+            <li><a href="news.html">News</a></li>
+            <li><a href="features.html">Features</a></li>
+            <li><a href="anime.html">Anime</a></li>
+            <li><a href="schedule.html">Schedule</a></li>
+        </ul>
+    </div>
+    <hr>
+    <div class="filter-bar">
+        <input type="search" id="content-search" placeholder="Search feature articles...">
+        <select id="category-filter">
+            <option value="all">All Categories</option>
+            <option value="industry">Industry & Production</option>
+            <option value="culture">Critical Essays & Culture</option>
+            <option value="retrospectives">Retrospectives & Spotlights</option>
+        </select>
+        <span id="filter-status">Showing 8 items.</span>
+    </div>
+    <hr>
+    <div class="content">
+        <div class="side">
+            <div class="news-sections">
+                Industry & Production
+            </div>
+            <div class="cards filterable-card" data-category="industry">
+                <img src="images/kshap boom.png" alt="The K-Shaped Boom">
+                <div class="cards-body">
+                    <a href="The K-Shaped Boom.html">
+                        <h3>The K-Shaped Boom</h3>
+                        <p>Examining how record-breaking global revenues are reshaping studio resources while leaving structural labor disparities untouched.</p>
+                    </a>
+                </div>
+            </div>
+            <div class="cards filterable-card" data-category="industry">
+                <img src="images/the one piece is real.png" alt="The Evolution of Streaming and Global Distribution">
+                <div class="cards-body">
+                    <a href="evolution.html">
+                        <h3>The Evolution of Streaming & Global Distribution</h3>
+                        <p>How international audiences now drive over 70% of production financing.</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="middle">
+            <div class="news-sections">
+                Critical Essays & Culture
+            </div>
+            <div class="cards filterable-card" data-category="culture">
+                <img src="images/cowboy bebop.png" alt="Nostalgia as a Market Strategy">
+                <div class="cards-body">
+                    <a href="market strategy.html">
+                        <h3>Nostalgia as a Market Strategy</h3>
+                        <p>Why studios are leaning heavily into 90s and 2000s revival to capture an aging demographic.</p>
+                    </a>
+                </div>
+            </div>
+            <div class="cards filterable-card" data-category="culture">
+                <img src="images/berserk.png" alt="The Rise of the Slow-Burn Seinen">
+                <div class="cards-body">
+                    <a href="slow burn.html">
+                        <h3>The Rise of the Slow-Burn Seinen</h3>
+                        <p>Exploring why atmospheric, character-driven dramas and historical series are rivaling traditional battle shonen.</p>
+                    </a>
+                </div>
+            </div>
+            <div class="cards filterable-card" data-category="culture">
+                <img src="images/demon slayer.png" alt="Overseas Markets vs Domestic Fatigue">
+                <div class="cards-body">
+                    <a href="overseas market.html">
+                        <h3>Overseas Markets vs Domestic Fatigue</h3>
+                        <p>How shifting international viewership is actively influencing modern narrative themes.</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="side">
+            <div class="news-sections">
+                Retrospectives & Spotlights
+            </div>
+            <div class="cards filterable-card" data-category="retrospectives">
+                <img src="images/satoshikon.png" alt="Satoshi Kon">
+                <div class="cards-body">
+                    <a href="satoshi kon.html">
+                        <h3>Exploring the Visionary Mind of Satoshi Kon</h3>
+                        <p>Dissecting reality, psychological illusion and cinematic transitions in Millennium Actress & Perfect Blue</p>
+                    </a>
+                </div>
+            </div>
+            <div class="cards filterable-card" data-category="retrospectives">
+                <img src="images/tetsuya chiba.png" alt="Tetsuya Chiba">
+                <div class="cards-body">
+                    <a href="tetsuya chiba.html">
+                        <h3>Carrying the Torch of Sports Drama</h3>
+                        <p>How foundational creators like the late Tetsuya Chiba established the emotional blueprint for modern athletic anime.</p>
+                    </a>
+                </div>
+            </div>
+            <div class="cards filterable-card" data-category="retrospectives">
+                <img src="images/spirited_away.png" alt="Tracing a Century of Motion">
+                <div class="cards-body">
+                    <a href="history.html">
+                        <h3>Tracing a Century of Motion</h3>
+                        <p>A historical overview of the Evolution of Japanese Animation.</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>

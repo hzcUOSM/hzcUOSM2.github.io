@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News — AniPulse</title>
+    <link rel="stylesheet" href="website.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manufacturing+Consent&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="title">
+        <a href="homepage.html">AniPulse</a>
+    </div>
+    <hr>
+    <div class="edition-bar">
+        <span id="edition-date"></span>
+        <button type="button" id="theme-toggle">Night Edition</button>
+    </div>
+    <hr>
+    <div class="nav-bar">
+        <ul class="nav-bar">
+            <li><a href="news.html">News</a></li>
+            <li><a href="features.html">Features</a></li>
+            <li><a href="anime.html">Anime</a></li>
+            <li><a href="schedule.html">Schedule</a></li>
+        </ul>
+    </div>
+    <hr>
+    <div class="filter-bar">
+        <input type="search" id="content-search" placeholder="Search news stories...">
+        <select id="category-filter">
+            <option value="all">All Categories</option>
+            <option value="tributes">Tributes & Culture</option>
+            <option value="releases">Movies & Seasons</option>
+            <option value="music">Music & Awards</option>
+        </select>
+        <span id="filter-status">Showing 9 items.</span>
+    </div>
+    <hr>
+    <div class="content">
+        <div class="side">
+            <div class="news-sections">
+                Industry Honors & Cultural Tributes
+            </div>
+            <div class="cards filterable-card" data-category="tributes">
+                <img src="images/tsuchida_hiroshi.jpg" alt="Hiroshi Tsuchida">
+                <div class="cards-body">
+                    <a href="hiroshi tsuchida.html">
+                        <h3>In Memory of Hiroshi Tsuchida</h3>
+                        <p>Anime community pays respects following the passing of renowned voice and screen actor.</p>
+                    </a>
+                </div>
+            </div>
+            <div class="cards filterable-card" data-category="tributes">
+                <img src="images/ghibli.png" alt="Studio Ghibli and Joe Hisaishi">
+                <div class="cards-body">
+                    <a href="ghibli.html">
+                        <h3>Studio Ghibli Connections</h3>
+                        <p>Frequent collaborator and Composer Joe Hisaishi named Los Angeles Philharmonic's Composer-in-Residence.</p>
+                    </a>
+                </div>
+            </div>
+            <div class="cards filterable-card" data-category="tributes">
+                <img src="images/Nishinomiya_City_Koryo_junior_high_school.jpg" alt="Nishinomiya Kita High School">
+                <div class="cards-body">
+                    <a href="nishinomiya.html">
+                        <h3>Real-life School Landmark</h3>
+                        <p>The high school that inspired The Melancholy of Haruhi Suzumiya opens its doors to the public one last time.</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="middle">
+            <div class="news-sections">
+                Movies & New Seasons Confirmations
+            </div>
+            <div class="cards filterable-card" data-category="releases">
+                <img src="images/kaiju no.8.png" alt="Kaiju No. 8: The Final Mission">
+                <div class="cards-body">
+                    <a href="kaiju no8.html">
+                        <h3>Kaiju No.8: The Final Mission</h3>
+                        <p>Hit Sci-Fi series officially announces theatrical film releasing in 2027.</p>
+                    </a>
+                </div>
+            </div>
+            <div class="cards filterable-card" data-category="releases">
+                <img src="images/our-last-crusade-or-the-rise-of-a-new-world.png" alt="Our Last Crusade or the Rise of a New World Season 3">
+                <div class="cards-body">
+                    <a href="our last crusade.html">
+                        <h3>Our Last Crusade or the Rise of a New World Season 3</h3>
+                        <p>Fantasy hit officially confirms return with returning cast and staff.</p>
+                    </a>
+                </div>
+            </div>
+            <div class="cards filterable-card" data-category="releases">
+                <img src="images/akane-and-some-of-her-friends-in-akane-banashi.png" alt="Akane-banashi Season 2">
+                <div class="cards-body">
+                    <a href="akane.html">
+                        <h3>Akane-banashi Season 2</h3>
+                        <p>Rakugo manga adaptation drops new teaser trailer and key visuals.</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="side">
+            <div class="news-sections">
+                Others
+            </div>
+            <div class="cards filterable-card" data-category="music">
+                <img src="images/witch of the holy night.png" alt="Supercell Returns: Yoru to Ao">
+                <div class="cards-body">
+                    <a href="supercell.html">
+                        <h3>Supercell Returns</h3>
+                        <p>"Yoru to Ao" marks the official, historic reunion of the legendary J-pop group Supercell and vocalist Nagi Yanagi.</p>
+                    </a>
+                </div>
+            </div>
+            <div class="cards filterable-card" data-category="music">
+                <img src="images/lemon.png" alt="Kenshi Yonezu Lemon">
+                <div class="cards-body">
+                    <a href="kenshi yonezu.html">
+                        <h3>Breaking Records</h3>
+                        <p>Kenshi Yonezu's "Lemon" becomes first Japanese music video to hit 1 Billion Views on YouTube.</p>
+                    </a>
+                </div>
+            </div>
+            <div class="cards filterable-card" data-category="music">
+                <img src="images/nippon-anime-awards.png" alt="Nippon Anime Awards 2027">
+                <div class="cards-body">
+                    <a href="nippon.html">
+                        <h3>Japan Launches Official Nippon Anime Awards for 2027</h3>
+                        <p>The Association of Japan Animations has unveiled a new awards program to honor creators and works from within Japan.</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>

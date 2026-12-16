@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AniPulse — Homepage</title>
+    <link rel="stylesheet" href="website.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manufacturing+Consent&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="title">
+        <a href="homepage.html">AniPulse</a>
+    </div>
+    <hr>
+    <div class="edition-bar">
+        <span id="edition-date"></span>
+        <button type="button" id="theme-toggle">Night Edition</button>
+    </div>
+    <hr>
+    <div class="nav-bar">
+        <ul class="nav-bar">
+            <li><a href="news.html">News</a></li>
+            <li><a href="features.html">Features</a></li>
+            <li><a href="anime.html">Anime</a></li>
+            <li><a href="schedule.html">Schedule</a></li>
+        </ul>
+    </div>
+    <hr>
+
+    <div class="filter-bar">
+        <input type="text" id="content-search" placeholder="Search homepage stories...">
+        <select id="category-filter">
+            <option value="all">All Categories</option>
+            <option value="Anime">Anime</option>
+            <option value="Manga">Manga</option>
+            <option value="Industry">Industry</option>
+        </select>
+        <span id="filter-status">Showing 6 items.</span>
+    </div>
+
+    <div class="content">
+        <div class="side">
+            <div class="cards filterable-card" data-category="Anime">
+                <img src="images/cyberpunk.png" alt="Cyberpunk: Edgerunners 2">
+                <div class="cards-body">
+                    <a href="cyberpunk.html">
+                        <h3>Cyberpunk: Edgerunners 2</h3>
+                        <p>Studio Trigger's return to the Night City has officially started streaming on Netflix.</p>
+                    </a>
+                </div>
+            </div>
+            <div class="cards filterable-card" data-category="Anime">
+                <img src="images/jojo.png" alt="JoJo's Bizarre Adventure: Steel Ball Run">
+                <div class="cards-body">
+                    <a href="jojo.html">
+                        <h3>JoJo's Bizarre Adventure: Steel Ball Run</h3>
+                        <p>Netflix's adaptation of the seventh part of the franchise is officially rolling out.</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="middle">
+            <div class="cards filterable-card" data-category="Manga">
+                <img src="images/tetsuya chiba.png" alt="Tetsuya Chiba">
+                <div class="cards-body">
+                    <a href="tetsuya.html">
+                        <h3>Manga Author Tetsuya Chiba Passed at 87</h3>
+                        <p>The titan of Japanese manga, first mangaka to receive the nation's prestigious Order of Culture, passed away in Tokyo.</p>
+                    </a>
+                </div>
+            </div>
+            <div class="cards filterable-card" data-category="Anime">
+                <img src="images/bleach.jpeg" alt="The Conclusion of Bleach">
+                <div class="cards-body">
+                    <a href="bleach.html">
+                        <h3>The Conclusion of Bleach</h3>
+                        <p>The Bleach Anime has officially concluded its 22-year run with the final episode of The Thousand-Year Blood War arc.</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="side">
+            <div class="cards filterable-card" data-category="Industry">
+                <img src="images/marvel-kadokawa.png" alt="Marvel x Kadokawa Collaboration">
+                <div class="cards-body">
+                    <a href="kawadoka.html">
+                        <h3>Marvel x Kadokawa Collaboration</h3>
+                        <p>A new partnership launched 5 collaborative projects blending U.S. comic icons with Japanese manga formats.</p>
+                    </a>
+                </div>
+            </div>
+            <div class="cards filterable-card" data-category="Anime">
+                <img src="images/apothecary diaries.jpeg" alt="The Apothecary Diaries Season 3">
+                <div class="cards-body">
+                    <a href="apothecary diaries.html">
+                        <h3>The Apothecary Diaries (Season 3)</h3>
+                        <p>Maomao's return is among Crunchyroll's current lineup alongside new theme song releases.</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <hr>
+    <section class="reader-box">
+        <h3>Reader Tips & Feedback</h3>
+        <p class="reader-intro">Spot a typo, have an anime tip, or want to share feedback on an edition?</p>
+
+        <form id="reader-form" novalidate>
+            <div class="reader-field">
+                <label for="reader-name">Name</label>
+                <input type="text" id="reader-name" name="name" placeholder="Your name">
+            </div>
+
+            <div class="reader-field">
+                <label for="reader-email">Email</label>
+                <input type="email" id="reader-email" name="email" placeholder="you@example.com">
+            </div>
+
+            <div class="reader-field">
+                <label for="reader-message">Message</label>
+                <textarea id="reader-message" name="message" rows="4" placeholder="Write your tip or feedback (at least 10 characters)..."></textarea>
+                <span id="char-count">0 characters</span>
+            </div>
+
+            <button type="submit" class="reader-submit">Send Note</button>
+            <p id="form-feedback" aria-live="polite"></p>
+        </form>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
